@@ -1,0 +1,4 @@
+/* Moonwhisk Vale 색: 아이콘의 바다·하늘 청록, 마나 수정 보라. 다크 강조색은 기존 사이트 강조색(#74d8e5) 그대로.
+   대비: #1d6d86 / 흰 바탕 5.9:1, 흰 글자 / #1d6d86 5.9:1, #74d8e5 / #141618 11.0:1, #06181c / #74d8e5 11.0:1 */
+:root{--accent:#1d6d86;--on-accent:#ffffff;--wash-1:#6cc6ff;--wash-2:#a68bff;--wash-3:#4fd1c5}
+@media (prefers-color-scheme:dark){:root{--accent:#74d8e5;--on-accent:#06181c;--wash-1:#3b8fd0;--wash-2:#7d62d8;--wash-3:#2f9e95}}
